@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0061_000-X.yaml, hash: 'sha256:31e6089100ab83e4d40a0fb04bfbbb4f95e23df69061a0d60f724764999f1f0c'}
+  - {seq: 0, filename: KR6r0061_000-X.yaml, hash: 'sha256:c9cc0f2dcf135ca5e0a03a014fccb6728722979bb2b0cb631fb6ce07f48135d2'}
   - {seq: 1, filename: KR6r0061_001-X.yaml, hash: 'sha256:25c82ad2a8ff297db3578539100d4e34a9487aa973b351844a0b2910d46f8fc0'}
   - {seq: 2, filename: KR6r0061_002-X.yaml, hash: 'sha256:5947d16f9592a4c84ab64fdfeb868fdcbb75ae95e0900a70ab420256433eafa8'}
   - {seq: 3, filename: KR6r0061_003-X.yaml, hash: 'sha256:c0a2014332d7469ce270f02a6f06149e017077af92fdc7e78bd6260fca3734d6'}
@@ -51,7 +51,7 @@ assets:
   - {seq: 29, filename: KR6r0061_029-X.yaml, hash: 'sha256:30fbf4385c11395bdce7d6f911f7047703d8201fecb6678f55bd6f7a64d19ba3'}
   - {seq: 30, filename: KR6r0061_030-X.yaml, hash: 'sha256:e4990b2e90f7320b85e65177817a8c3909456e8cbab0e00fd8328a67a2bc38f8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0061_000-X.markers.yaml, hash: 'sha256:846ad0ed92a45ae8ec2c20677126a3eae39869bb081dab20ee1443bd2612bbe0'}
+  - {seq: 0, role: markers, filename: assets/KR6r0061_000-X.markers.yaml, hash: 'sha256:31f61513fe7e1adf2135b36d1b5de78d7e53b955766afe07e4f106dcd3dc9fe5'}
   - {seq: 1, role: markers, filename: assets/KR6r0061_001-X.markers.yaml, hash: 'sha256:e10e0108757dd1971a34e10d9e68be2bcb5b4ead45132caf7a1af5a5d0ab0985'}
   - {seq: 2, role: markers, filename: assets/KR6r0061_002-X.markers.yaml, hash: 'sha256:01797209c61d1b8392294f805ed228f67d69b18c2c73dcb1eb8429e76de375e7'}
   - {seq: 3, role: markers, filename: assets/KR6r0061_003-X.markers.yaml, hash: 'sha256:35034efdf93fdcb5ff265e98e0b7a1f55f6c401b80ee2c2326e7d8f30b11880d'}
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0061_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1522-A
@@ -97,7 +97,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0061_X_000-mulu-2
     span:
-    - front
+    - body
     - 222
     - 222
   label: No. 1522-B
@@ -107,7 +107,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0061_X_000-mulu-3
     span:
-    - front
+    - body
     - 1209
     - 1209
   label: 六學十二科
@@ -117,7 +117,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0061_X_000-mulu-4
     span:
-    - front
+    - body
     - 1318
     - 1318
   label: 新脩科分六學僧傳目錄
@@ -14033,4 +14033,4 @@ table_of_contents:
   label: 宋點點師
   type: mulu
   level: 1
-hash: sha256:c16eefb086f2171a077b896646e892ca57c3129e6039051da538edf1fb50577f
+hash: sha256:c9f424398a86f74c120e86809a4f5d413a127981e5c813bf08628fba72588220
